@@ -41,7 +41,7 @@ const API_CONFIG = Object.freeze({
         }
     },
     
-    // Current active service (change this to switch between services)
+    // Current active service (change to switch between services)
     ACTIVE_SERVICE: "DEMO_MODE",
     
     // API Keys (these should be set via environment variables in production)
@@ -73,6 +73,6 @@ const API_CONFIG = Object.freeze({
 // Export for use in other modules
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = API_CONFIG;
-} else {
+} else if (typeof window !== 'undefined') {
     window.API_CONFIG = API_CONFIG;
 }
