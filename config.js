@@ -1,7 +1,7 @@
 // Configuration for AI Image Generation Services
 // This file contains the configuration for various AI image generation APIs
 
-const API_CONFIG = {
+const API_CONFIG = Object.freeze({
     // Currently supported AI image generation services
     SERVICES: {
         OPENAI_DALLE: {
@@ -68,7 +68,7 @@ const API_CONFIG = {
         minimal: "minimalist design, {MAIN_PROMPT}, clean composition, simple elements, modern aesthetic, uncluttered",
         enhanced_vintage: "ultra-detailed vintage poster, {MAIN_PROMPT}, rich textures, authentic 1960s style, museum quality, professional design"
     }
-};
+});
 
 // Export for use in other modules
 if (typeof module !== 'undefined' && module.exports) {
